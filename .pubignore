@@ -1,0 +1,12 @@
+.agents/
+.claude/
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+pubspec.lock
+example/android/local.properties
+AGENTS.md
+CLAUDE.md
+skills-lock.json
+tool/
+test/integration/

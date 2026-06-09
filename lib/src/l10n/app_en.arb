@@ -1,0 +1,269 @@
+{
+  "@@locale": "en",
+  "loading": "Loading...",
+  "retry": "Retry",
+  "refresh": "Refresh",
+  "home": "DApp",
+  "wallet": "Wallet",
+  "copy": "Copy",
+  "contactCustomerService": "Contact Support",
+  "contactCustomerServiceDescription": "If you need to report an issue, email us at {email}. To help us investigate, include your wallet address, transaction hash, screenshots, and a brief description. Never share your private key or recovery phrase with anyone.",
+  "@contactCustomerServiceDescription": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "copySupportEmail": "Copy Email",
+  "supportEmailCopied": "Email copied.",
+  "continueAction": "Continue",
+  "back": "Back",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "submit": "Submit",
+  "submitting": "Submitting...",
+  "createWallet": "Create Wallet",
+  "importWallet": "Import Wallet",
+  "deposit": "Deposit",
+  "withdraw": "Transfer",
+  "name": "Name",
+  "amount": "Amount",
+  "network": "Network",
+  "address": "Address",
+  "balance": "Balance",
+  "max": "MAX",
+  "walletSettings": "Wallet Settings",
+  "security": "Security",
+  "exportRecoveryPhrase": "Export Recovery Phrase",
+  "deleteWallet": "Delete Wallet",
+  "deleteWalletConfirmTitle": "Delete this wallet?",
+  "deleteWalletConfirmDescription": "This removes the local wallet account and login session from this device. Make sure you have backed up your recovery phrase before continuing.",
+  "confirmDeleteWallet": "Confirm Delete",
+  "recoveryPhrase": "Recovery Phrase",
+  "mnemonic12Words": "Mnemonic (12 words)",
+  "walletAddressUnavailable": "Wallet address unavailable",
+  "addressCopied": "Address copied.",
+  "recoveryPhraseCopied": "Recovery phrase copied.",
+  "mnemonicCopied": "Mnemonic copied.",
+  "walletImported": "Wallet imported.",
+  "walletOnboardingTitle": "One wallet for Web3",
+  "walletOnboardingSubtitle": "Wallet · Trading · NFT · Earn · DApp",
+  "walletAgreementPrefix": "Agree to ",
+  "walletAgreementUserAgreement": "User Agreement",
+  "walletAgreementAnd": " and ",
+  "walletAgreementPrivacyPolicy": "Privacy Policy",
+  "walletAgreementSuffix": "",
+  "walletAgreementRequired": "Please read and agree to the User Agreement and Privacy Policy first.",
+  "saveFailedRetry": "Save failed. Please retry.",
+  "importFailedRetry": "Import failed. Please retry.",
+  "failedLoadAssets": "Failed to load assets.",
+  "failedLoadMnemonicRetry": "Failed to load mnemonic. Please retry.",
+  "authenticateToRevealMnemonic": "Verify with your device lock to reveal your recovery phrase.",
+  "verifyToCreateWallet": "Verify with your device lock to create this wallet.",
+  "verifyToImportWallet": "Verify with your device lock to import this wallet.",
+  "verifyToDeleteWallet": "Verify with your device lock to delete this wallet.",
+  "verifyToTransfer": "Verify with your device lock to authorize this transfer.",
+  "verifyToSignDappMessage": "Verify with your device lock to sign this DApp message.",
+  "verifyToSendDappTransaction": "Verify with your device lock to send this DApp transaction.",
+  "biometricAuthCanceled": "Authentication canceled.",
+  "biometricAuthUnavailable": "Device authentication is unavailable on this device.",
+  "biometricAuthNotEnrolled": "Set up a device lock, Face ID, Touch ID, or fingerprint authentication first.",
+  "biometricAuthLockedOut": "Device authentication is locked. Try again later.",
+  "biometricAuthInProgress": "Authentication is already in progress.",
+  "biometricAuthFailedRetry": "Authentication failed. Please retry.",
+  "mnemonicUnavailable": "Mnemonic unavailable.",
+  "noAssetAvailable": "No asset available.",
+  "tabActionUnavailable": "Tab action is unavailable.",
+  "loadingAssets": "Loading assets...",
+  "selfCustodialWallet": "Self-Custodial Wallet",
+  "noHskAssetsYet": "No HSK assets yet.",
+  "noSolAssetsYet": "No SOL assets yet.",
+  "onlySendAssetsOnNetworkToAddress": "Only send assets on {network} network to this address.",
+  "@onlySendAssetsOnNetworkToAddress": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "copyAddress": "Copy Address",
+  "write12WordsHint": "Write these 12 words down in order and keep them offline.",
+  "storePhraseWarning": "Store this phrase offline. Anyone with it can control your wallet assets.",
+  "verifyRecoveryPhrase": "Verify Recovery Phrase",
+  "verifyEnterWordsAtPositions": "To continue, enter the words at positions {positions}.",
+  "@verifyEnterWordsAtPositions": {
+    "placeholders": {
+      "positions": {}
+    }
+  },
+  "saving": "Saving...",
+  "walletSaveHandlerUnavailable": "Wallet save handler is unavailable. Please retry.",
+  "deleteWalletFailedRetry": "Failed to delete wallet. Please retry.",
+  "verifyWordMissing": "Please enter word #{index}.",
+  "@verifyWordMissing": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "verifyWordIncorrect": "Word #{index} is incorrect. Please retry.",
+  "@verifyWordIncorrect": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "wordLabel": "Word #{index}",
+  "@wordLabel": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "wordPlaceholder": "{index}.",
+  "@wordPlaceholder": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "importing": "Importing...",
+  "pleaseEnterAll12MnemonicWords": "Please enter all 12 mnemonic words.",
+  "invalidMnemonicFormat": "Invalid mnemonic format. Please check each word.",
+  "neverShareRecoveryPhrase": "Never share your recovery phrase. Anyone with it can control your wallet assets.",
+  "reveal": "Reveal",
+  "hide": "Hide",
+  "withdrawHeader": "{assetName}\nTransfer",
+  "@withdrawHeader": {
+    "placeholders": {
+      "assetName": {}
+    }
+  },
+  "clipboardAddressInvalid": "Clipboard address is not a valid {network} address.",
+  "@clipboardAddressInvalid": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "noAssetAvailableForWithdraw": "No asset available for transfer.",
+  "enterValidRecipientAddress": "Please enter a valid {network} recipient address.",
+  "@enterValidRecipientAddress": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "enterValidAmount": "Please enter a valid amount.",
+  "amountExceedsBalance": "Amount exceeds available balance.",
+  "withdrawServiceUnavailable": "Transfer service is unavailable.",
+  "withdrawRequestSubmitted": "Transfer request submitted.",
+  "withdrawFailedRetry": "Transfer failed. Please retry.",
+  "kytGuardBlocked": "This address did not pass the security risk check. Transfers are not supported.",
+  "transferResult": "Transfer Result",
+  "withdrawResultPendingTitle": "Transfer submitted",
+  "withdrawResultPendingDescription": "Waiting for the network to confirm this transaction.",
+  "withdrawResultSuccessTitle": "Transfer completed",
+  "withdrawResultSuccessDescription": "The transaction has been confirmed on-chain.",
+  "withdrawResultFailedTitle": "Transfer failed",
+  "withdrawResultFailedDescription": "The transaction was submitted but failed on-chain.",
+  "transactionHash": "Transaction hash",
+  "transactionDetails": "Transaction Details",
+  "viewOnExplorer": "View on explorer",
+  "done": "Done",
+  "copied": "Copied.",
+  "networkFee": "Network fee",
+  "estimating": "Estimating...",
+  "amountReceived": "Amount received",
+  "withdrawalAmount": "Transfer amount",
+  "enterSolanaAddress": "Enter Solana address",
+  "enterHashKeyAddress": "Enter HSK address",
+  "enterChainAddress": "Enter {chain} address (0x...)",
+  "@enterChainAddress": {
+    "placeholders": {
+      "chain": {}
+    }
+  },
+  "onlyUseNetworkForWithdrawal": "Only use {network} network for this transfer.",
+  "@onlyUseNetworkForWithdrawal": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "searchDapp": "Search DApp",
+  "dappDisclaimer": "The development and maintenance of the following DApp have no relation to HashKey.",
+  "loadFailedRetry": "Load failed, please retry",
+  "noMatchingDapp": "No matching DApp found",
+  "dappLinkBlocked": "This link is blocked.",
+  "dappLinkVerificationFailed": "This link could not be verified and was blocked.",
+  "pageLoadFailedRetry": "Page failed to load. Check your network and retry.",
+  "dapp": "DApp",
+  "connectWallet": "Connect Wallet",
+  "connectWalletSummary": "This site is requesting access to your wallet.",
+  "userRejectedRequest": "User rejected the request.",
+  "unsupportedWalletMethod": "Unsupported wallet method.",
+  "walletRequestFailed": "Wallet request failed.",
+  "walletNotTrusted": "Wallet is not trusted for this DApp.",
+  "invalidMessagePayload": "Invalid message payload.",
+  "invalidTransactionPayload": "Invalid transaction payload.",
+  "signMessage": "Sign Message",
+  "signTransaction": "Sign Transaction",
+  "signTransactions": "Sign Transactions",
+  "signAndSend": "Sign & Send",
+  "signMessageSummary": "You are about to sign a message for this DApp.",
+  "signTransactionSummary": "You are about to sign a Solana transaction for this DApp.",
+  "signTransactionsSummary": "You are about to sign multiple Solana transactions for this DApp.",
+  "signAndSendSummary": "You are about to sign and send a Solana transaction for this DApp.",
+  "signAndSendSummaryEvm": "You are about to send an EVM transaction for this DApp.",
+  "approveTokenSpendingTitle": "Approve {token} spending",
+  "@approveTokenSpendingTitle": {
+    "placeholders": {
+      "token": {}
+    }
+  },
+  "approveTokenSpendingTitleUnknown": "Approve spending",
+  "confirmSwapTitle": "Confirm swap",
+  "contractInteractionSummary": "This transaction will interact with a smart contract.",
+  "authorizationToken": "Token",
+  "authorizationAmount": "Approval amount",
+  "authorizedContractAndMethod": "Authorized contract / method",
+  "swapContract": "Swap contract",
+  "contractAddress": "Contract address",
+  "method": "Method",
+  "unknownMethod": "Unknown method",
+  "unlimitedApproval": "Unlimited",
+  "unlimitedTokenApproval": "Unlimited {token}",
+  "@unlimitedTokenApproval": {
+    "placeholders": {
+      "token": {}
+    }
+  },
+  "tokenApprovalWarning": "After approval, this contract can use your token within the approved amount.",
+  "unlimitedApprovalWarning": "This is an unlimited approval. The contract can continue using this token until you revoke it.",
+  "swapTransactionWarning": "This is the swap transaction. Review the DApp quote before approving.",
+  "switchNetwork": "Switch Network",
+  "switchNetworkSummary": "This DApp is requesting to switch your EVM network.",
+  "requestedNetworkNotSupported": "Requested network is not supported.",
+  "currentWalletNotRequired": "Current wallet is not required by this transaction.",
+  "invalidSignatureSlot": "Invalid signature slot in transaction.",
+  "walletNotConnected": "Wallet is not connected.",
+  "localWalletUnavailable": "Local wallet is unavailable.",
+  "reject": "Reject",
+  "approve": "Approve",
+  "messageLabel": "Message",
+  "transactionsLabel": "Transactions",
+  "recipient": "Recipient",
+  "reviewRequestDetails": "Review the details before approving this request.",
+  "approveTrustedDappWarning": "Only approve requests from DApps you trust.",
+  "messageBytesValue": "{bytes} bytes",
+  "@messageBytesValue": {
+    "placeholders": {
+      "bytes": {}
+    }
+  },
+  "account": "Account",
+  "registerId": "Register ID",
+  "login": "Login",
+  "register": "Register",
+  "walletLabelValue": "Wallet: {walletId}",
+  "@walletLabelValue": {
+    "placeholders": {
+      "walletId": {}
+    }
+  },
+  "homeAuthenticatingWallet": "Authenticating wallet...",
+  "homeLocalWalletCheckFailed": "Local wallet check failed",
+  "homeAuthFailedRetry": "Wallet authentication failed. Please retry.",
+  "homeNetworkRestrictedSwitchNetworkRetry": "Network access is restricted. Switch network and retry."
+}

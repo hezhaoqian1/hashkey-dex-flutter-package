@@ -1,0 +1,269 @@
+{
+  "@@locale": "zh",
+  "loading": "加载中...",
+  "retry": "重试",
+  "refresh": "刷新",
+  "home": "DApp",
+  "wallet": "钱包",
+  "copy": "复制",
+  "contactCustomerService": "联系客服",
+  "contactCustomerServiceDescription": "如需反馈使用问题，请发送邮件至 {email}。为了帮助我们定位问题，建议您在邮件中附上钱包地址、交易哈希、问题截图和简要描述。请勿向任何人提供私钥或助记词。",
+  "@contactCustomerServiceDescription": {
+    "placeholders": {
+      "email": {}
+    }
+  },
+  "copySupportEmail": "复制邮箱",
+  "supportEmailCopied": "邮箱已复制。",
+  "continueAction": "继续",
+  "back": "返回",
+  "cancel": "取消",
+  "confirm": "确认",
+  "submit": "提交",
+  "submitting": "提交中...",
+  "createWallet": "创建钱包",
+  "importWallet": "导入钱包",
+  "deposit": "充值",
+  "withdraw": "转账",
+  "name": "名称",
+  "amount": "数量",
+  "network": "网络",
+  "address": "地址",
+  "balance": "余额",
+  "max": "全部",
+  "walletSettings": "钱包设置",
+  "security": "安全",
+  "exportRecoveryPhrase": "导出助记词",
+  "deleteWallet": "删除钱包",
+  "deleteWalletConfirmTitle": "删除这个钱包？",
+  "deleteWalletConfirmDescription": "这会从当前设备移除本地钱包账户和登录状态。继续前请确认你已备份助记词。",
+  "confirmDeleteWallet": "确认删除",
+  "recoveryPhrase": "助记词",
+  "mnemonic12Words": "助记词（12 个单词）",
+  "walletAddressUnavailable": "钱包地址不可用",
+  "addressCopied": "地址已复制。",
+  "recoveryPhraseCopied": "助记词已复制。",
+  "mnemonicCopied": "助记词已复制。",
+  "walletImported": "钱包已导入。",
+  "walletOnboardingTitle": "Web3 入口，一个就够",
+  "walletOnboardingSubtitle": "钱包 · 交易 · NFT · 赚币 · DApp",
+  "walletAgreementPrefix": "同意《",
+  "walletAgreementUserAgreement": "用户协议",
+  "walletAgreementAnd": "》与《",
+  "walletAgreementPrivacyPolicy": "隐私政策",
+  "walletAgreementSuffix": "》",
+  "walletAgreementRequired": "请先阅读并同意《用户协议》和《隐私政策》。",
+  "saveFailedRetry": "保存失败，请重试。",
+  "importFailedRetry": "导入失败，请重试。",
+  "failedLoadAssets": "资产加载失败。",
+  "failedLoadMnemonicRetry": "助记词加载失败，请重试。",
+  "authenticateToRevealMnemonic": "请通过设备锁验证以显示助记词。",
+  "verifyToCreateWallet": "请通过设备锁验证以创建钱包。",
+  "verifyToImportWallet": "请通过设备锁验证以导入钱包。",
+  "verifyToDeleteWallet": "请通过设备锁验证以删除钱包。",
+  "verifyToTransfer": "请通过设备锁验证以授权本次转账。",
+  "verifyToSignDappMessage": "请通过设备锁验证以签署本次 DApp 消息。",
+  "verifyToSendDappTransaction": "请通过设备锁验证以发送本次 DApp 交易。",
+  "biometricAuthCanceled": "认证已取消。",
+  "biometricAuthUnavailable": "当前设备不支持设备验证。",
+  "biometricAuthNotEnrolled": "请先设置设备锁、Face ID、Touch ID 或指纹认证。",
+  "biometricAuthLockedOut": "设备验证已锁定，请稍后重试。",
+  "biometricAuthInProgress": "认证正在进行中。",
+  "biometricAuthFailedRetry": "认证失败，请重试。",
+  "mnemonicUnavailable": "助记词不可用。",
+  "noAssetAvailable": "暂无可用资产。",
+  "tabActionUnavailable": "标签操作不可用。",
+  "loadingAssets": "资产加载中...",
+  "selfCustodialWallet": "自托管钱包",
+  "noHskAssetsYet": "暂无 HSK 资产。",
+  "noSolAssetsYet": "暂无 SOL 资产。",
+  "onlySendAssetsOnNetworkToAddress": "请仅向该地址转入 {network} 网络资产。",
+  "@onlySendAssetsOnNetworkToAddress": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "copyAddress": "复制地址",
+  "write12WordsHint": "请按顺序抄写这 12 个单词并离线保存。",
+  "storePhraseWarning": "请离线保管助记词，任何拿到助记词的人都可控制你的钱包资产。",
+  "verifyRecoveryPhrase": "校验助记词",
+  "verifyEnterWordsAtPositions": "继续前，请填写第 {positions} 个单词。",
+  "@verifyEnterWordsAtPositions": {
+    "placeholders": {
+      "positions": {}
+    }
+  },
+  "saving": "保存中...",
+  "walletSaveHandlerUnavailable": "钱包保存处理器不可用，请重试。",
+  "deleteWalletFailedRetry": "删除钱包失败，请重试。",
+  "verifyWordMissing": "请输入第 {index} 个单词。",
+  "@verifyWordMissing": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "verifyWordIncorrect": "第 {index} 个单词不正确，请重试。",
+  "@verifyWordIncorrect": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "wordLabel": "第 {index} 个单词",
+  "@wordLabel": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "wordPlaceholder": "{index}.",
+  "@wordPlaceholder": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "importing": "导入中...",
+  "pleaseEnterAll12MnemonicWords": "请输入全部 12 个助记词。",
+  "invalidMnemonicFormat": "助记词格式无效，请检查每个单词。",
+  "neverShareRecoveryPhrase": "切勿分享助记词，任何持有者都可以控制你的钱包资产。",
+  "reveal": "显示",
+  "hide": "隐藏",
+  "withdrawHeader": "{assetName}\n转账",
+  "@withdrawHeader": {
+    "placeholders": {
+      "assetName": {}
+    }
+  },
+  "clipboardAddressInvalid": "剪贴板地址不是有效的 {network} 地址。",
+  "@clipboardAddressInvalid": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "noAssetAvailableForWithdraw": "暂无可转账资产。",
+  "enterValidRecipientAddress": "请输入有效的 {network} 收款地址。",
+  "@enterValidRecipientAddress": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "enterValidAmount": "请输入有效金额。",
+  "amountExceedsBalance": "金额超过可用余额。",
+  "withdrawServiceUnavailable": "转账服务不可用。",
+  "withdrawRequestSubmitted": "转账请求已提交。",
+  "withdrawFailedRetry": "转账失败，请重试。",
+  "kytGuardBlocked": "该地址未通过安全风控校验，暂不支持转账。",
+  "transferResult": "转账结果",
+  "withdrawResultPendingTitle": "转账已提交",
+  "withdrawResultPendingDescription": "正在等待网络确认这笔交易。",
+  "withdrawResultSuccessTitle": "转账完成",
+  "withdrawResultSuccessDescription": "交易已在链上确认。",
+  "withdrawResultFailedTitle": "转账失败",
+  "withdrawResultFailedDescription": "交易已提交，但链上执行失败。",
+  "transactionHash": "交易哈希",
+  "transactionDetails": "交易详情",
+  "viewOnExplorer": "在浏览器中查看",
+  "done": "完成",
+  "copied": "已复制。",
+  "networkFee": "网络费",
+  "estimating": "估算中...",
+  "amountReceived": "到账数量",
+  "withdrawalAmount": "转账数量",
+  "enterSolanaAddress": "请输入 Solana 地址",
+  "enterHashKeyAddress": "请输入 HSK 地址",
+  "enterChainAddress": "请输入 {chain} 地址（0x...）",
+  "@enterChainAddress": {
+    "placeholders": {
+      "chain": {}
+    }
+  },
+  "onlyUseNetworkForWithdrawal": "该转账仅支持 {network} 网络。",
+  "@onlyUseNetworkForWithdrawal": {
+    "placeholders": {
+      "network": {}
+    }
+  },
+  "searchDapp": "搜索 DApp",
+  "dappDisclaimer": "以下 DApp 的开发与维护与 HashKey 无关。",
+  "loadFailedRetry": "加载失败，请重试",
+  "noMatchingDapp": "未找到匹配的 DApp",
+  "dappLinkBlocked": "该链接已被拦截。",
+  "dappLinkVerificationFailed": "该链接无法完成安全校验，已被拦截。",
+  "pageLoadFailedRetry": "页面加载失败，请检查网络后重试。",
+  "dapp": "DApp",
+  "connectWallet": "连接钱包",
+  "connectWalletSummary": "该站点正在请求访问你的钱包。",
+  "userRejectedRequest": "用户已拒绝请求。",
+  "unsupportedWalletMethod": "不支持的钱包方法。",
+  "walletRequestFailed": "钱包请求失败。",
+  "walletNotTrusted": "该 DApp 尚未被信任。",
+  "invalidMessagePayload": "消息参数无效。",
+  "invalidTransactionPayload": "交易参数无效。",
+  "signMessage": "签名消息",
+  "signTransaction": "签名交易",
+  "signTransactions": "批量签名",
+  "signAndSend": "签名并发送",
+  "signMessageSummary": "你将为该 DApp 签名一条消息。",
+  "signTransactionSummary": "你将为该 DApp 签名一笔 Solana 交易。",
+  "signTransactionsSummary": "你将为该 DApp 批量签名多笔 Solana 交易。",
+  "signAndSendSummary": "你将为该 DApp 签名并发送一笔 Solana 交易。",
+  "signAndSendSummaryEvm": "你将为该 DApp 发送一笔 EVM 交易。",
+  "approveTokenSpendingTitle": "授权 {token}",
+  "@approveTokenSpendingTitle": {
+    "placeholders": {
+      "token": {}
+    }
+  },
+  "approveTokenSpendingTitleUnknown": "授权",
+  "confirmSwapTitle": "确认兑换",
+  "contractInteractionSummary": "该交易将与智能合约交互。",
+  "authorizationToken": "授权代币",
+  "authorizationAmount": "授权数量",
+  "authorizedContractAndMethod": "授权合约 / 方法",
+  "swapContract": "兑换合约",
+  "contractAddress": "合约地址",
+  "method": "方法",
+  "unknownMethod": "未知方法",
+  "unlimitedApproval": "无限授权",
+  "unlimitedTokenApproval": "无限 {token}",
+  "@unlimitedTokenApproval": {
+    "placeholders": {
+      "token": {}
+    }
+  },
+  "tokenApprovalWarning": "授权后，该合约可在授权额度内使用你的代币。",
+  "unlimitedApprovalWarning": "这是无限授权。该合约可持续使用该代币，直到你撤销授权。",
+  "swapTransactionWarning": "这是兑换交易，请在同意前确认 DApp 报价。",
+  "switchNetwork": "切换网络",
+  "switchNetworkSummary": "该 DApp 正在请求切换你的 EVM 网络。",
+  "requestedNetworkNotSupported": "请求的网络暂不支持。",
+  "currentWalletNotRequired": "当前钱包不是该交易所需签名账户。",
+  "invalidSignatureSlot": "交易签名槽位无效。",
+  "walletNotConnected": "钱包尚未连接。",
+  "localWalletUnavailable": "本地钱包不可用。",
+  "reject": "拒绝",
+  "approve": "同意",
+  "messageLabel": "消息",
+  "transactionsLabel": "交易数",
+  "recipient": "收款地址",
+  "reviewRequestDetails": "请在同意前确认以下请求详情。",
+  "approveTrustedDappWarning": "仅同意你信任的 DApp 请求。",
+  "messageBytesValue": "{bytes} 字节",
+  "@messageBytesValue": {
+    "placeholders": {
+      "bytes": {}
+    }
+  },
+  "account": "账户",
+  "registerId": "注册 ID",
+  "login": "登录",
+  "register": "注册",
+  "walletLabelValue": "钱包：{walletId}",
+  "@walletLabelValue": {
+    "placeholders": {
+      "walletId": {}
+    }
+  },
+  "homeAuthenticatingWallet": "正在验证钱包身份...",
+  "homeLocalWalletCheckFailed": "本地钱包检查失败",
+  "homeAuthFailedRetry": "钱包鉴权失败，请稍后重试",
+  "homeNetworkRestrictedSwitchNetworkRetry": "网络访问受限，请切换网络后重试"
+}
